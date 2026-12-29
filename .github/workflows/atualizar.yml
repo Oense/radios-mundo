@@ -14,20 +14,47 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios por ordem de idioma
+      - name: Juntar listas de radios com bandeiras
         run: |
           python3 - << 'EOF'
-          import urllib.request
+          import urllib.request, re
+
           codes = ["pt","br","ao","cv","mz","mo","es","ar","bo","cl","co","cr","cu","do","ec","sv","gt","hn","mx","ni","pa","py","pe","pr","uy","ve","gb","us","as","ai","ag","au","bs","bb","bm","bw","ca","ky","dm","fj","gh","gi","gd","gu","gy","ie","im","jm","ke","lr","mw","mt","mu","na","nz","ng","ph","rw","sc","sg","za","lc","vc","tz","tt","um","vi","ug","zm","zw","af","al","dz","ad","aq","am","aw","at","az","bh","bd","by","be","bj","ba","bg","bi","kh","cm","bq","cn","km","cg","cd","ci","hr","cw","cy","cz","dk","eg","er","ee","et","fo","fi","fr","pf","ge","de","gr","gl","gp","gn","ht","hk","hu","is","in","id","ir","iq","il","it","jp","jo","kz","xk","kw","kg","lv","lb","ly","li","lt","lu","mg","my","ml","mq","md","mc","mn","me","ma","mm","np","nl","nc","kp","mk","no","om","pk","ps","pl","qa","re","ro","ru","sm","sa","sn","rs","sk","si","kr","lk","sd","sr","se","ch","sy","tw","tj","th","tg","tn","tr","ua","ae","uz","va","vn","ye"]
-          base = "https://githubusercontent.com"
+
+          nomes = {
+              "pt": "Portugal", "br": "Brasil", "ao": "Angola", "cv": "Cabo Verde", "mz": "Moçambique", "mo": "Macau",
+              "es": "Espanha", "ar": "Argentina", "bo": "Bolívia", "cl": "Chile", "co": "Colômbia", "cr": "Costa Rica",
+              "cu": "Cuba", "do": "República Dominicana", "ec": "Equador", "sv": "El Salvador", "gt": "Guatemala",
+              "hn": "Honduras", "mx": "México", "ni": "Nicarágua", "pa": "Panamá", "py": "Paraguai", "pe": "Peru",
+              "pr": "Porto Rico", "uy": "Uruguai", "ve": "Venezuela", "gb": "Reino Unido", "us": "Estados Unidos",
+              "au": "Austrália", "ca": "Canadá", "ie": "Irlanda", "nz": "Nova Zelândia", "za": "África do Sul",
+              "fr": "França", "de": "Alemanha", "it": "Itália", "nl": "Países Baixos", "ch": "Suíça", "be": "Bélgica",
+              "jp": "Japão", "kr": "Coreia do Sul", "cn": "China", "ru": "Rússia", "ua": "Ucrânia", "pl": "Polónia",
+              "se": "Suécia", "no": "Noruega", "dk": "Dinamarca", "fi": "Finlândia", "gr": "Grécia", "tr": "Turquia"
+          }
+
+          def flag(c):
+              return "".join(chr(127397 + ord(ch)) for ch in c.upper())
+
+          base = "https://githubusercontent.com" + "AlonDrilich/radio-playlists/main/countries/"
+
           with open("radios_mundo.m3u", "w", encoding="utf-8") as out:
               out.write("#EXTM3U\n")
               for c in codes:
                   try:
                       with urllib.request.urlopen(base + c + ".m3u", timeout=15) as r:
                           for line in r.read().decode("utf-8").splitlines():
-                              if line.strip() and line.strip() != "#EXTM3U":
-                                  out.write(line + "\n")
+                              s = line.strip()
+                              if s and s != "#EXTM3U":
+                                  if s.startswith("#EXTINF"):
+                                      m = re.search(r'group-title="([^"]*)"', s)
+                                      nome_pais = nomes.get(c, m.group(1) if m else c.upper())
+                                      novo_grupo = f'group-title="{flag(c)} {nome_pais}"'
+                                      if m:
+                                          s = re.sub(r'group-title="[^"]*"', novo_grupo, s)
+                                      else:
+                                          s = s.replace("#EXTINF:-1", f"#EXTINF:-1 {novo_grupo}", 1)
+                                  out.write(s + "\n")
                   except Exception:
                       pass
           EOF
