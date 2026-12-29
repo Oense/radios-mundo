@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios com nomes corretos para OTT
+      - name: Juntar listas de radios com bandeiras completas
         run: |
           python3 - << 'EOF'
           import urllib.request, re
@@ -25,6 +25,37 @@ jobs:
               "gb": "UK",
               "us": "USA",
               "um": "USA",
+              "pr": "USA - Puerto Rico",
+              "as": "USA - American Samoa",
+              "gu": "USA - Guam",
+              "vi": "USA - US Virgin Islands",
+              "ai": "UK - Anguilla",
+              "bm": "UK - Bermuda",
+              "ky": "UK - Cayman Islands",
+              "gi": "UK - Gibraltar",
+              "im": "UK - Isle of Man",
+              "mo": "China - Macao",
+              "hk": "China - Hong Kong",
+              "aw": "Netherlands - Aruba",
+              "cw": "Netherlands - Curacao",
+              "bq": "Netherlands - Bonaire",
+              "fo": "Denmark - Faroe Islands",
+              "gl": "Denmark - Greenland",
+              "gf": "France - French Guiana",
+              "pf": "France - French Polynesia",
+              "gp": "France - Guadeloupe",
+              "mq": "France - Martinique",
+              "nc": "France - New Caledonia",
+              "re": "France - Reunion",
+              "ag": "Antigua and Barbuda",
+              "ba": "Bosnia and Herzegovina",
+              "lc": "Saint Lucia",
+              "vc": "Saint Vincent and the Grenadines",
+              "tt": "Trinidad and Tobago",
+              "cd": "Congo, The Democratic Republic of the",
+              "cg": "Congo",
+              "kr": "Korea, Republic of",
+              "kp": "Korea, Democratic People's Republic of",
               "ru": "Russia",
               "ir": "Iran",
               "sy": "Syria",
@@ -35,13 +66,8 @@ jobs:
               "vn": "Vietnam",
               "tr": "Turkey",
               "ps": "Palestine",
-              "bq": "Netherlands",
               "mm": "Myanmar",
-              "va": "Vatican City",
-              "cd": "Democratic Republic of the Congo",
-              "cg": "Republic of the Congo",
-              "kr": "Republic of Korea",
-              "kp": "North Korea"
+              "va": "Vatican City"
           }
 
           host = ".".join(["raw", "githubusercontent", "com"])
