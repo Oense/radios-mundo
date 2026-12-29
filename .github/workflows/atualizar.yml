@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios com nomes otimizados para OTT
+      - name: Juntar listas de radios com nomes corretos para OTT
         run: |
           python3 - << 'EOF'
           import urllib.request, re
@@ -22,18 +22,26 @@ jobs:
           codes = ["pt","br","ao","cv","mz","mo","es","ar","bo","cl","co","cr","cu","do","ec","sv","gt","hn","mx","ni","pa","py","pe","pr","uy","ve","gb","us","as","ai","ag","au","bs","bb","bm","bw","ca","ky","dm","fj","gh","gi","gd","gu","gy","ie","im","jm","ke","lr","mw","mt","mu","na","nz","ng","ph","rw","sc","sg","za","lc","vc","tz","tt","um","vi","ug","zm","zw","af","al","dz","ad","aq","am","aw","at","az","bh","bd","by","be","bj","ba","bg","bi","kh","cm","bq","cn","km","cg","cd","ci","hr","cw","cy","cz","dk","eg","er","ee","et","fo","fi","fr","pf","ge","de","gr","gl","gp","gn","ht","hk","hu","is","in","id","ir","iq","il","it","jp","jo","kz","xk","kw","kg","lv","lb","ly","li","lt","lu","mg","my","ml","mq","md","mc","mn","me","ma","mm","np","nl","nc","kp","mk","no","om","pk","ps","pl","qa","re","ro","ru","sm","sa","sn","rs","sk","si","kr","lk","sd","sr","se","ch","sy","tw","tj","th","tg","tn","tr","ua","ae","uz","va","vn","ye"]
 
           ott_names = {
-              "gb": "UK", "us": "USA", "um": "USA", "vi": "US Virgin Islands",
-              "mo": "Macau", "hk": "Hong Kong", "tw": "Taiwan",
-              "ru": "Russia", "kr": "South Korea", "kp": "North Korea",
-              "ir": "Iran", "sy": "Syria", "ve": "Venezuela", "bo": "Bolivia",
-              "tz": "Tanzania", "md": "Moldova", "vn": "Vietnam",
-              "ci": "Ivory Coast", "cv": "Cape Verde", "cz": "Czech Republic",
-              "tr": "Turkey", "mk": "Macedonia", "ps": "Palestine",
-              "cd": "DR Congo", "cg": "Congo", "bq": "Netherlands",
-              "ba": "Bosnia", "tt": "Trinidad", "ag": "Antigua",
-              "vc": "Saint Vincent", "lc": "Saint Lucia", "va": "Vatican",
-              "ps": "Palestine", "re": "Reunion", "gp": "Guadeloupe",
-              "mq": "Martinique", "pf": "French Polynesia", "nc": "New Caledonia"
+              "gb": "UK",
+              "us": "USA",
+              "um": "USA",
+              "ru": "Russia",
+              "ir": "Iran",
+              "sy": "Syria",
+              "ve": "Venezuela",
+              "bo": "Bolivia",
+              "tz": "Tanzania",
+              "md": "Moldova",
+              "vn": "Vietnam",
+              "tr": "Turkey",
+              "ps": "Palestine",
+              "bq": "Netherlands",
+              "mm": "Myanmar",
+              "va": "Vatican City",
+              "cd": "Democratic Republic of the Congo",
+              "cg": "Republic of the Congo",
+              "kr": "Republic of Korea",
+              "kp": "North Korea"
           }
 
           host = ".".join(["raw", "githubusercontent", "com"])
