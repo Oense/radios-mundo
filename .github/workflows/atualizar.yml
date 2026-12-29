@@ -30,7 +30,7 @@ jobs:
               "pr": "Puerto Rico",
               "as": "American Samoa",
               "ai": "Anguilla",
-              "ag": "Antigua & Barbuda",
+              "ag": "AC",
               "bm": "Bermuda",
               "ky": "Cayman Islands",
               "gi": "Gibraltar",
@@ -43,9 +43,9 @@ jobs:
               "aq": "Antarctica",
               "aw": "Aruba",
               "ba": "Bosnia and Herzegovina",
-              "cd": "Congo, Democratic Republic of the",
+              "cd": "CG",
               "cg": "Congo - Brazzaville",
-              "ci": "Cote d'Ivoire",
+              "ci": "IV",
               "cw": "Curaçao",
               "fo": "Faroe Islands",
               "pf": "French Polynesia",
@@ -55,9 +55,9 @@ jobs:
               "xk": "Albania",
               "mq": "Martinique",
               "nc": "New Caledonia",
-              "kp": "Korea, North",
+              "kp": "KN",
               "re": "Réunion",
-              "kr": "Korea, South",
+              "kr": "KS",
               "bq": "Netherlands",
               "ru": "Russia",
               "ir": "Iran",
@@ -98,4 +98,3 @@ jobs:
           git add radios_mundo.m3u
           git commit -m "Atualizacao automatica das radios" || exit 0
           git push
-
