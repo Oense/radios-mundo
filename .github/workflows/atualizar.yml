@@ -36,7 +36,8 @@ jobs:
           def flag(c):
               return "".join(chr(127397 + ord(ch)) for ch in c.upper())
 
-          base = "https://githubusercontent.com" + "AlonDrilich/radio-playlists/main/countries/"
+          host = ".".join(["raw", "githubusercontent", "com"])
+          base = "https://" + host + "/AlonDrilich/radio-playlists/main/countries/"
 
           with open("radios_mundo.m3u", "w", encoding="utf-8") as out:
               out.write("#EXTM3U\n")
@@ -62,7 +63,7 @@ jobs:
       - name: Guardar ficheiro atualizado
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add radios_mundo.m3u
           git commit -m "Atualizacao automatica das radios" || exit 0
           git push
