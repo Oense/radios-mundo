@@ -2,8 +2,8 @@ name: Atualizar Radios Mundo
 
 on:
   schedule:
-    - cron: '0 4 * * *' # Atualiza todos os dias às 04:00 da manhã
-  workflow_dispatch:      # Permite atualizar manualmente sempre que quiser
+    - cron: '0 4 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
 
       - name: Juntar listas de radios por ordem de idioma
         run: |
-          python3 -c '
+          python3 - << 'EOF'
           import urllib.request
           codes = ["pt","br","ao","cv","mz","mo","es","ar","bo","cl","co","cr","cu","do","ec","sv","gt","hn","mx","ni","pa","py","pe","pr","uy","ve","gb","us","as","ai","ag","au","bs","bb","bm","bw","ca","ky","dm","fj","gh","gi","gd","gu","gy","ie","im","jm","ke","lr","mw","mt","mu","na","nz","ng","ph","rw","sc","sg","za","lc","vc","tz","tt","um","vi","ug","zm","zw","af","al","dz","ad","aq","am","aw","at","az","bh","bd","by","be","bj","ba","bg","bi","kh","cm","bq","cn","km","cg","cd","ci","hr","cw","cy","cz","dk","eg","er","ee","et","fo","fi","fr","pf","ge","de","gr","gl","gp","gn","ht","hk","hu","is","in","id","ir","iq","il","it","jp","jo","kz","xk","kw","kg","lv","lb","ly","li","lt","lu","mg","my","ml","mq","md","mc","mn","me","ma","mm","np","nl","nc","kp","mk","no","om","pk","ps","pl","qa","re","ro","ru","sm","sa","sn","rs","sk","si","kr","lk","sd","sr","se","ch","sy","tw","tj","th","tg","tn","tr","ua","ae","uz","va","vn","ye"]
           base = "https://githubusercontent.com"
@@ -30,7 +30,7 @@ jobs:
                                   out.write(line + "\n")
                   except Exception:
                       pass
-          '
+          EOF
 
       - name: Guardar ficheiro atualizado
         run: |
