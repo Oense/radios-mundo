@@ -23211,55 +23211,55 @@ https://streams.radiomast.io/c35d311e-cc60-41b9-b0c5-339e62c14dee
 # Streams belong to their stations; 72FM does not own, operate or curate them.
 # Listen in the browser: https://72fm.com
 # 72FM: https://72fm.com/station/be24f32c-3b6e-4e35-9f52-f72a1d3584ca?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiofarda.com/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="USA" radio="true",Radio Farda
+#EXTINF:-1 tvg-logo="https://www.radiofarda.com/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="USA - Outlying Islands" radio="true",Radio Farda
 https://stream.radiojar.com/cp13r2cpn3quv
 # 72FM: https://72fm.com/station/840b9a52-efa3-479e-91e0-27eca4da9b07?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",The Breeze
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",The Breeze
 http://65.108.105.26:7617/stream
 # 72FM: https://72fm.com/station/10674899-aa35-4855-86ee-464e6b279ff4?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",Coolfm Dance 90
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",Coolfm Dance 90
 https://mediagw.e-tiger.net/stream/zc06
 # 72FM: https://72fm.com/station/0c99ede0-6b5a-420e-a401-2f324d9d02d0?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",Halloween Radio Oldies
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",Halloween Radio Oldies
 https://radio1.streamserver.link/radio/8020/hro-aac
 # 72FM: https://72fm.com/station/fe4dc8a9-b2a0-4660-8aa4-c66428854c5c?source=m3u
-#EXTINF:-1 tvg-logo="https://i1.wp.com/popgoldradio.com/wp-content/uploads/2015/04/pgr-logo.png" group-title="USA" radio="true",Pop Gold Radio
+#EXTINF:-1 tvg-logo="https://i1.wp.com/popgoldradio.com/wp-content/uploads/2015/04/pgr-logo.png" group-title="USA - Outlying Islands" radio="true",Pop Gold Radio
 https://popgoldradio-libstrm.radioca.st/;
 # 72FM: https://72fm.com/station/8d79497f-6f50-486a-bacd-97bf47cb7e65?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",93.7 KHJ Oldies
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",93.7 KHJ Oldies
 https://ice26.securenetsystems.net/KKHJHD2
 # 72FM: https://72fm.com/station/aeb82637-ba20-4cee-9072-50cab4f9e723?source=m3u
-#EXTINF:-1 tvg-logo="https://www.hrhradio.com/wp-content/uploads/2023/08/HRH-BLANCO.png" group-title="USA" radio="true",Hard Rock Heaven
+#EXTINF:-1 tvg-logo="https://www.hrhradio.com/wp-content/uploads/2023/08/HRH-BLANCO.png" group-title="USA - Outlying Islands" radio="true",Hard Rock Heaven
 https://ais-sa2.cdnstream1.com/1521_128
 # 72FM: https://72fm.com/station/2a9e6aa2-20bc-4037-bd30-9990d88bd4aa?source=m3u
-#EXTINF:-1 tvg-logo="https://images.zeno.fm/YXeTLa2e7erckTN9hbes5qKpEgFrFTqNJ7gmwdAEa3g/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNmRhMTUwYjgtNTkwYS00ODU5LWExZmMtY2NhMGRlZDM2NzM2L2ltYWdlLz91PTE3MDEyODA4ODUwMDA" group-title="USA" radio="true",Workout Time
+#EXTINF:-1 tvg-logo="https://images.zeno.fm/YXeTLa2e7erckTN9hbes5qKpEgFrFTqNJ7gmwdAEa3g/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNmRhMTUwYjgtNTkwYS00ODU5LWExZmMtY2NhMGRlZDM2NzM2L2ltYWdlLz91PTE3MDEyODA4ODUwMDA" group-title="USA - Outlying Islands" radio="true",Workout Time
 https://stream-175.surfernetwork.com/60pg6mi67hytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MHBnNm1pNjdoeXR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrX0dzOEU3Q1JKU0piU2NoZFYwY0NBIiwiaWF0IjoxNzg2OTIwNTgzLCJleHAiOjE3ODY5MjA2NDN9.EVpOGXMTOtGNydRMlQzIUO8rfhG5KYRyBSNaF6kU46s
 # 72FM: https://72fm.com/station/a0742466-5326-4b22-99f7-b1cef79f542b?source=m3u
-#EXTINF:-1 tvg-logo="https://i0.wp.com/www.suburbspod.com/wp-content/uploads/2022/01/rts-radio-web_thumb.jpg" group-title="USA" radio="true",Rockin' the Suburbs Radio
+#EXTINF:-1 tvg-logo="https://i0.wp.com/www.suburbspod.com/wp-content/uploads/2022/01/rts-radio-web_thumb.jpg" group-title="USA - Outlying Islands" radio="true",Rockin' the Suburbs Radio
 https://streaming.radio.co/sca22d43b1/listen
 # 72FM: https://72fm.com/station/527c3b06-9786-4f33-8f90-33f2379c8e68?source=m3u
-#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/1620/66ce09d8549fa.jpg" group-title="USA" radio="true",Minnesota Music Channel
+#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/1620/66ce09d8549fa.jpg" group-title="USA - Outlying Islands" radio="true",Minnesota Music Channel
 https://stream-01.aiir.com/vtrrdk83knmuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2dHJyZGs4M2tubXV2IiwiaG9zdCI6InN0cmVhbS0wMS5haWlyLmNvbSIsInJ0dGwiOjUsImp0aSI6ImRZQjlQQXZ4VHZhMjc3Y1ZCMVpGSFEiLCJpYXQiOjE3ODY5MTUyNTMsImV4cCI6MTc4NjkxNTMxM30.1fezl3hfb1bfcJKpN-0Zzh_X-bYb78PDSir0Se7f2oo
 # 72FM: https://72fm.com/station/21d284f0-00ce-4f38-8afd-854fd0c877e1?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",X Transmission FM
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",X Transmission FM
 http://custom-azura1.my-control-panel.com/listen/x_transmission_fm/radio.mp3
 # 72FM: https://72fm.com/station/336a7cfc-7475-47d3-8c6c-31e3de263607?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",Grits Radio
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",Grits Radio
 http://169.61.85.22/grits
 # 72FM: https://72fm.com/station/d553a594-90df-4395-bf13-b01d6e997d08?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",MXTR FM
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",MXTR FM
 https://streaming.live365.com/a03037
 # 72FM: https://72fm.com/station/93ca319b-6949-4485-8f6e-d734ea3fe06f?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",PhoenixFireFM
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",PhoenixFireFM
 http://listen.jjhof.com:6969/stream
 # 72FM: https://72fm.com/station/b0a1633b-ad38-45ea-b8d2-0745f10dd4bf?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",Quiet Village Radio
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",Quiet Village Radio
 http://broadcast.shoutcheap.com:8424/streamhttp://broadcast.shoutcheap.com:8424/stream
 # 72FM: https://72fm.com/station/12c78ace-db77-4e5b-9a63-ec899d33c7a1?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",WSNR.US
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",WSNR.US
 https://www.stepnorthdigitalradio.com:6008/stream
 # 72FM: https://72fm.com/station/b8b4310c-5ca1-4e1f-b8c0-6ef5fde296bb?source=m3u
-#EXTINF:-1 group-title="USA" radio="true",WQNA
+#EXTINF:-1 group-title="USA - Outlying Islands" radio="true",WQNA
 http://ingest.live365.com:8000/a38152_live
 # Radio stations in U.S. Virgin Islands
 # Source: Radio Browser (https://www.radio-browser.info), public domain data.
@@ -29232,34 +29232,34 @@ https://ecmanager2.pro-fhi.net:1515/stream
 # Streams belong to their stations; 72FM does not own, operate or curate them.
 # Listen in the browser: https://72fm.com
 # 72FM: https://72fm.com/station/23abc80c-ae6b-4dab-8998-28e08cca4d54?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",Caprice Spacesynth
+#EXTINF:-1 group-title="Bonaire" radio="true",Caprice Spacesynth
 http://79.120.39.202:9111/
 # 72FM: https://72fm.com/station/0314dcbc-da16-4ca2-90d4-15a2cd761ba8?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",Mega Hit FM
+#EXTINF:-1 group-title="Bonaire" radio="true",Mega Hit FM
 https://megahitfm.krioyohosting.com:1012/stream
 # 72FM: https://72fm.com/station/6f34f732-a350-4677-b112-07aab239bab0?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",Radio Atletico Stream
+#EXTINF:-1 group-title="Bonaire" radio="true",Radio Atletico Stream
 https://caster.hosting078.nl:1650/stream
 # 72FM: https://72fm.com/station/308f2db3-71a1-4f75-bc3a-f86715520c59?source=m3u
-#EXTINF:-1 tvg-logo="https://clubdedaltons.nl/" group-title="Netherlands" radio="true",Club De Daltons
+#EXTINF:-1 tvg-logo="https://clubdedaltons.nl/" group-title="Bonaire" radio="true",Club De Daltons
 https://proxy1.audiostreamen.nl/clubdedaltons.mp3
 # 72FM: https://72fm.com/station/4cc8aaeb-b624-42e1-8b87-69f18950b65f?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",TROPICAL SPICE RADIO
+#EXTINF:-1 group-title="Bonaire" radio="true",TROPICAL SPICE RADIO
 https://auds1.intacs.com/tropicalspiceradio
 # 72FM: https://72fm.com/station/b04fd5c7-8f94-406f-b9ff-1c1fea28e3da?source=m3u
-#EXTINF:-1 tvg-logo="https://solidfm.com/wp-content/uploads/2023/05/fav-icon-300x300.png" group-title="Netherlands" radio="true",Solid FM 93.1
+#EXTINF:-1 tvg-logo="https://solidfm.com/wp-content/uploads/2023/05/fav-icon-300x300.png" group-title="Bonaire" radio="true",Solid FM 93.1
 https://caribspy.com/proxy/solidfm/stream/;?type=http&amp;nocache=107036
 # 72FM: https://72fm.com/station/deee9775-41ff-4e36-8b1f-2b8e601eb3e7?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",KISS FM Nederland
+#EXTINF:-1 group-title="Bonaire" radio="true",KISS FM Nederland
 https://stream.kissfm.nl/kissfm
 # 72FM: https://72fm.com/station/3e84059f-d864-4e15-bc25-05d3281869fc?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",Alpha 93.1 FM Riscado
+#EXTINF:-1 group-title="Bonaire" radio="true",Alpha 93.1 FM Riscado
 http://kadushi.westream.cloud:8100/xstream
 # 72FM: https://72fm.com/station/ec72b9a1-6260-4671-8cf2-847292131b5f?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",RTV Purmerend
+#EXTINF:-1 group-title="Bonaire" radio="true",RTV Purmerend
 http://stream.zxp.nl:8000/radiopurmerend_bb
 # 72FM: https://72fm.com/station/963327f1-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Netherlands" radio="true",Bon FM 102.7 Riscado
+#EXTINF:-1 group-title="Bonaire" radio="true",Bon FM 102.7 Riscado
 http://bonfm5.primcast.com:6482/;
 # Radio stations in China
 # Source: Radio Browser (https://www.radio-browser.info), public domain data.
@@ -31347,76 +31347,76 @@ http://65.108.198.245:8856/
 # Streams belong to their stations; 72FM does not own, operate or curate them.
 # Listen in the browser: https://72fm.com
 # 72FM: https://72fm.com/station/da169b36-d453-450e-90c9-274c65c15b2c?source=m3u
-#EXTINF:-1 tvg-logo="https://www.mas99.cw/favicon.ico" group-title="CW" radio="true",Radio Mas 99.7 FM
+#EXTINF:-1 tvg-logo="https://www.mas99.cw/favicon.ico" group-title="Curaçao" radio="true",Radio Mas 99.7 FM
 https://kadushi.westream.cloud/listen/mas99/live
 # 72FM: https://72fm.com/station/32182b4e-cd2c-4291-821d-6a969eb7b37f?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Radio Krioyo 89.7 FM
+#EXTINF:-1 group-title="Curaçao" radio="true",Radio Krioyo 89.7 FM
 https://radios.wakenext.com/hls/radio_kriyoyo_2/live.m3u8
 # 72FM: https://72fm.com/station/961f6e31-0e80-4f8a-87b3-721592fcda2e?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Dolfijn FM 97.3
+#EXTINF:-1 group-title="Curaçao" radio="true",Dolfijn FM 97.3
 http://radiostreamfm.com:8130/radio.mp3
 # 72FM: https://72fm.com/station/a2ae6442-1297-4676-95ab-4fbf8d1a5ccb?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090036010.jpg?alt=media&token=a1458f19-fb94-4f54-85e6-449b151630b4" group-title="CW" radio="true",Paradise FM 00's & 10's
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090036010.jpg?alt=media&token=a1458f19-fb94-4f54-85e6-449b151630b4" group-title="Curaçao" radio="true",Paradise FM 00's & 10's
 https://stream.paradisefm.cw/00s10s
 # 72FM: https://72fm.com/station/41948753-a7ca-40ce-852d-554a1e5cee69?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085815429.jpg?alt=media&token=96ee0b32-9993-4842-916d-450162276bce" group-title="CW" radio="true",Paradise FM 60s & 70s
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085815429.jpg?alt=media&token=96ee0b32-9993-4842-916d-450162276bce" group-title="Curaçao" radio="true",Paradise FM 60s & 70s
 https://stream.paradisefm.cw/60s70s
 # 72FM: https://72fm.com/station/c895652a-090e-4908-86dd-d2feffef9a27?source=m3u
-#EXTINF:-1 tvg-logo="https://www.meionews.com/assets/portalmn/fmmeionorte-thumb.png" group-title="CW" radio="true",Meio Norte FM 99.9
+#EXTINF:-1 tvg-logo="https://www.meionews.com/assets/portalmn/fmmeionorte-thumb.png" group-title="Curaçao" radio="true",Meio Norte FM 99.9
 https://webradio.amsolution.com.br/radio/8280/meionorte
 # 72FM: https://72fm.com/station/8cd9bdb8-d6ab-42de-853b-4f009dcc76d9?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090259478.jpg?alt=media&token=d7b6447d-0f85-4983-97c1-31b02344c9da" group-title="CW" radio="true",Paradise FM Disco Inferno
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090259478.jpg?alt=media&token=d7b6447d-0f85-4983-97c1-31b02344c9da" group-title="Curaçao" radio="true",Paradise FM Disco Inferno
 https://stream.paradisefm.cw/ParadiseDiscoInferno
 # 72FM: https://72fm.com/station/3a1b3412-65a6-4d45-ad9b-7c02a924ac12?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Ritmo Antiyano FM
+#EXTINF:-1 group-title="Curaçao" radio="true",Ritmo Antiyano FM
 https://ec6.yesstreaming.net:3105/stream
 # 72FM: https://72fm.com/station/dfd8b19d-76bc-4d6b-bb41-d5b452d01cdc?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085450771.jpg?alt=media&token=7c8e0059-545b-4ba7-b15c-292e966d3e5f" group-title="CW" radio="true",Radio Active 104.5 FM
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085450771.jpg?alt=media&token=7c8e0059-545b-4ba7-b15c-292e966d3e5f" group-title="Curaçao" radio="true",Radio Active 104.5 FM
 https://kadushi.westream.cloud/listen/radioactive/RadioActive
 # 72FM: https://72fm.com/station/bf623240-80f1-42cb-ae81-b1fd2e7e9969?source=m3u
-#EXTINF:-1 tvg-logo="https://dolfijngo.com/wp-content/uploads/2022/06/cropped-fm-logo-1-180x180.png" group-title="CW" radio="true",Dolfijn FM Classic 80's 90's
+#EXTINF:-1 tvg-logo="https://dolfijngo.com/wp-content/uploads/2022/06/cropped-fm-logo-1-180x180.png" group-title="Curaçao" radio="true",Dolfijn FM Classic 80's 90's
 http://radiostreamfm.com:8120/radio.mp3
 # 72FM: https://72fm.com/station/6ab69153-2be2-48b4-bb0c-657c6edbbf22?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Radio Direct 107.1FM
+#EXTINF:-1 group-title="Curaçao" radio="true",Radio Direct 107.1FM
 https://edge1.direct107.com/;?type=http&nocache=28
 # 72FM: https://72fm.com/station/6502f701-0950-4c90-906a-5ef1511fdfb3?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Curacao.nu
+#EXTINF:-1 group-title="Curaçao" radio="true",Curacao.nu
 https://media.hostin.live/audio/curacaonu.mp3
 # 72FM: https://72fm.com/station/63eba272-1614-40f4-a8b3-dee50a79cb69?source=m3u
-#EXTINF:-1 tvg-logo="https://www.mas99.cw/wp-content/uploads/2024/04/cropped-Logo-Mas99-512-1.png" group-title="CW" radio="true",Radio Mas
+#EXTINF:-1 tvg-logo="https://www.mas99.cw/wp-content/uploads/2024/04/cropped-Logo-Mas99-512-1.png" group-title="Curaçao" radio="true",Radio Mas
 https://radios.wakenext.com/hls/radio_mas99/live.m3u8
 # 72FM: https://72fm.com/station/a393b4b5-4964-4d81-bdff-9b3bc9f23081?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_131655662.jpg?alt=media&token=3b0fd44f-02ec-483e-b0c5-2842e00d4ea0" group-title="CW" radio="true",Paradise FM 103.1 Curacao
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_131655662.jpg?alt=media&token=3b0fd44f-02ec-483e-b0c5-2842e00d4ea0" group-title="Curaçao" radio="true",Paradise FM 103.1 Curacao
 http://stream.paradisefm.cw/ParadiseFM
 # 72FM: https://72fm.com/station/74f523bc-4d06-4699-bd66-91842318fe12?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Hype Ambiente
+#EXTINF:-1 group-title="Curaçao" radio="true",Hype Ambiente
 https://stream.hyperadio.nl/ambiente.mp3
 # 72FM: https://72fm.com/station/aeddeaef-590f-4e21-ad86-2c29c53c004b?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Hype Latina
+#EXTINF:-1 group-title="Curaçao" radio="true",Hype Latina
 https://stream.hyperadio.nl/latina.mp3
 # 72FM: https://72fm.com/station/960c3d38-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Radio 94 Korsou - 94.5 Willemstad
+#EXTINF:-1 group-title="Curaçao" radio="true",Radio 94 Korsou - 94.5 Willemstad
 http://162.243.94.61:8028/;stream.mp3
 # 72FM: https://72fm.com/station/09e12efd-f96c-4f70-a407-64be9eca4747?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_131957009.jpg?alt=media&token=94a543cd-b615-42d6-9650-f01cbb525ec3" group-title="CW" radio="true",HITradio 915 Curacao
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_131957009.jpg?alt=media&token=94a543cd-b615-42d6-9650-f01cbb525ec3" group-title="Curaçao" radio="true",HITradio 915 Curacao
 http://stream.paradisefm.cw/HITradio915
 # 72FM: https://72fm.com/station/1584cdc3-7e41-4468-982f-11942404f54d?source=m3u
-#EXTINF:-1 tvg-logo="https://www.hyperadio.nl/wp-content/uploads/2025/02/cropped-New_Transparent-020-scaled-1.png" group-title="CW" radio="true",Hype Radio
+#EXTINF:-1 tvg-logo="https://www.hyperadio.nl/wp-content/uploads/2025/02/cropped-New_Transparent-020-scaled-1.png" group-title="Curaçao" radio="true",Hype Radio
 https://stream.hyperadio.nl/radio.mp3
 # 72FM: https://72fm.com/station/09915bf0-a722-49c0-92f7-e9951c45e53e?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Paradise FM Latin
+#EXTINF:-1 group-title="Curaçao" radio="true",Paradise FM Latin
 https://stream.paradisefm.cw/ParadiseLatin
 # 72FM: https://72fm.com/station/a8d28ee6-dcb3-4ce9-a6ea-0ca0bfc7f721?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090125214.jpg?alt=media&token=7c3b8daa-ae45-4725-9104-bf8a716c17c4" group-title="CW" radio="true",Paradise FM Nonstop
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090125214.jpg?alt=media&token=7c3b8daa-ae45-4725-9104-bf8a716c17c4" group-title="Curaçao" radio="true",Paradise FM Nonstop
 https://stream.paradisefm.cw/ParadiseNonstop
 # 72FM: https://72fm.com/station/8e4a923b-8a9c-4b14-9e46-2e16cd9e93de?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090816288.jpg?alt=media&token=60607aaa-889a-4415-aa2e-9d0e4442f84c" group-title="CW" radio="true",Radio Deltha 92.7 FM
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_090816288.jpg?alt=media&token=60607aaa-889a-4415-aa2e-9d0e4442f84c" group-title="Curaçao" radio="true",Radio Deltha 92.7 FM
 https://kadushi.westream.cloud/listen/delta/live
 # 72FM: https://72fm.com/station/a9165cd1-44df-4eb0-a330-c3b3b01258ed?source=m3u
-#EXTINF:-1 group-title="CW" radio="true",Joce production fm
+#EXTINF:-1 group-title="Curaçao" radio="true",Joce production fm
 http://stream.zeno.fm/hp4bpr101ehvv
 # 72FM: https://72fm.com/station/9f848be9-c47b-4f84-b0ab-83d8c7cc9a69?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085927930.jpg?alt=media&token=c3f2d6dd-6706-436b-bae6-57807357228c" group-title="CW" radio="true",Paradise FM 80's & 90's
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240830_085927930.jpg?alt=media&token=c3f2d6dd-6706-436b-bae6-57807357228c" group-title="Curaçao" radio="true",Paradise FM 80's & 90's
 https://stream.paradisefm.cw/80s90s
 # Radio stations in Cyprus
 # Source: Radio Browser (https://www.radio-browser.info), public domain data.
@@ -43159,49 +43159,49 @@ https://live.zhanafm.kz:8443/pionerfm
 # Streams belong to their stations; 72FM does not own, operate or curate them.
 # Listen in the browser: https://72fm.com
 # 72FM: https://72fm.com/station/130200f8-56f8-487b-bcf1-bac2f72e7709?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",KLAN Kosova FM
+#EXTINF:-1 group-title="Kosovo" radio="true",KLAN Kosova FM
 http://s4.radio.co/sd1d1904dc/listen
 # 72FM: https://72fm.com/station/29c5d450-576b-11ea-be63-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Kosova 1
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Kosova 1
 http://82.114.72.2:8088/
 # 72FM: https://72fm.com/station/9637649a-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",RTK Radio Kosova 1
+#EXTINF:-1 group-title="Kosovo" radio="true",RTK Radio Kosova 1
 http://82.114.72.2:8088/;.mp3
 # 72FM: https://72fm.com/station/adbc780e-24bd-4c7f-9fc9-d4b02a3f8e33?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Dukagjini
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Dukagjini
 http://s6.voscast.com:8824/;stream.mp3
 # 72FM: https://72fm.com/station/5ee3d745-db38-4f32-98a6-c08e41c2733f?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Zëri i Shtimes
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Zëri i Shtimes
 http://radio.1dhe1.com:8090/stream
 # 72FM: https://72fm.com/station/960e664f-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",RTK Radio Kosova 2
+#EXTINF:-1 group-title="Kosovo" radio="true",RTK Radio Kosova 2
 http://82.114.72.2:8098/;stream.mp3
 # 72FM: https://72fm.com/station/86d841af-e9d9-4917-9986-cae25a516087?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Albania" radio="true",Radio Kosova E Lire
+#EXTINF:-1 tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Kosovo" radio="true",Radio Kosova E Lire
 http://quasar.shoutca.st:8018/
 # 72FM: https://72fm.com/station/c79f7984-746a-11ea-b1cf-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",92.1 Capital FM
+#EXTINF:-1 group-title="Kosovo" radio="true",92.1 Capital FM
 http://cfm.albaservers.com:8010/
 # 72FM: https://72fm.com/station/89127635-0608-4fdd-9629-fec7b42586ec?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Helix 104.4 FM
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Helix 104.4 FM
 https://radyo1.radyo-dinle.tc:8276/stream
 # 72FM: https://72fm.com/station/7a9f9737-0270-4b28-a681-5cb422325f45?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radioplus.fm/favicon.ico" group-title="Albania" radio="true",Radio Plus
+#EXTINF:-1 tvg-logo="https://www.radioplus.fm/favicon.ico" group-title="Kosovo" radio="true",Radio Plus
 https://cast2.my-control-panel.com/proxy/radiopl1/stream
 # 72FM: https://72fm.com/station/b7f2d67d-36b8-4fac-ae4e-5e0bf71b0e87?source=m3u
-#EXTINF:-1 tvg-logo="https://glamradio.fm/images/Cafe_1637571735_1637577445.png" group-title="Albania" radio="true",Glam Radio
+#EXTINF:-1 tvg-logo="https://glamradio.fm/images/Cafe_1637571735_1637577445.png" group-title="Kosovo" radio="true",Glam Radio
 https://stream.glamradio.fm:8443/glamradio
 # 72FM: https://72fm.com/station/fe71e5b8-8ec9-483e-a9ba-1b667822b862?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radyohisar.com/favicon.ico" group-title="Albania" radio="true",Radyo Hisar
+#EXTINF:-1 tvg-logo="https://www.radyohisar.com/favicon.ico" group-title="Kosovo" radio="true",Radyo Hisar
 https://a8.asurahosting.com:6920/radio.mp3
 # 72FM: https://72fm.com/station/4e85b42a-0244-467a-921d-e14f1832736b?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Criteria
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Criteria
 https://www.radiocriteria.com/stream
 # 72FM: https://72fm.com/station/6e4f26d9-576b-11ea-be63-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio Kosova 2
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio Kosova 2
 http://82.114.72.2:8098/
 # 72FM: https://72fm.com/station/23745d0a-6d5e-4e98-bc23-a46d50443392?source=m3u
-#EXTINF:-1 group-title="Albania" radio="true",Radio K4 Shqip
+#EXTINF:-1 group-title="Kosovo" radio="true",Radio K4 Shqip
 http://fm.radiokfor.com:8080/;
 # Radio stations in Kuwait
 # Source: Radio Browser (https://www.radio-browser.info), public domain data.
