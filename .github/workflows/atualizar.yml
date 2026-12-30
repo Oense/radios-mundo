@@ -14,51 +14,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios sem misturar territorios
+      - name: Juntar listas de radios com 161 bandeiras OTT + 24 emojis no fundo
         run: |
           python3 - << 'EOF'
           import urllib.request, re
 
-          codes = ["pt","br","ao","cv","mz","mo","es","ar","bo","cl","co","cr","cu","do","ec","sv","gt","hn","mx","ni","pa","py","pe","pr","uy","ve","gb","us","as","ai","ag","au","bs","bb","bm","bw","ca","ky","dm","fj","gh","gi","gd","gu","gy","ie","im","jm","ke","lr","mw","mt","mu","na","nz","ng","ph","rw","sc","sg","za","lc","vc","tz","tt","um","vi","ug","zm","zw","af","al","dz","ad","aq","am","aw","at","az","bh","bd","by","be","bj","ba","bg","bi","kh","cm","bq","cn","km","cg","cd","ci","hr","cw","cy","cz","dk","eg","er","ee","et","fo","fi","fr","pf","ge","de","gr","gl","gp","gn","ht","hk","hu","is","in","id","ir","iq","il","it","jp","jo","kz","xk","kw","kg","lv","lb","ly","li","lt","lu","mg","my","ml","mq","md","mc","mn","me","ma","mm","np","nl","nc","kp","mk","no","om","pk","ps","pl","qa","re","ro","ru","sm","sa","sn","rs","sk","si","kr","lk","sd","sr","se","ch","sy","tw","tj","th","tg","tn","tr","ua","ae","uz","va","vn","ye"]
+          codes = [
+              "pt","br","ao","cv","mz",
+              "es","ar","bo","cl","co","cr","cu","do","ec","sv","gt","hn","mx","ni","pa","py","pe","uy","ve",
+              "gb","us","ag","au","bs","bb","bw","ca","dm","fj","gh","gd","gy","ie","jm","ke","lr","mw","mt","mu","na","nz","ng","ph","rw","sc","sg","za","lc","vc","tz","tt","ug","zm","zw",
+              "af","al","dz","ad","am","at","az","bh","bd","by","be","bj","ba","bg","bi","kh","cm","cn","km","cg","cd","ci","hr","cy","cz","dk","eg","er","ee","et","fi","fr","ge","de","gr","gn","ht","hu","is","in","id","ir","iq","il","it","jp","jo","kz","kw","kg","lv","lb","ly","li","lt","lu","mg","my","ml","md","mc","mn","me","ma","mm","np","nl","kp","mk","no","om","pk","ps","pl","qa","ro","ru","sm","sa","sn","rs","sk","si","kr","lk","sd","sr","se","ch","sy","tw","tj","th","tg","tn","tr","ua","ae","uz","va","vn","ye",
+              "mo","pr","as","ai","bm","ky","gi","gu","im","vi","um","aq","aw","bq","cw","fo","pf","gl","gp","hk","xk","mq","nc","re"
+          ]
 
           ott_names = {
               "gb": "UK",
               "us": "USA",
-              "um": "USA - Outlying Islands",
               "cv": "Cabo Verde",
-              "mo": "Macao",
-              "pr": "Puerto Rico",
-              "as": "American Samoa",
-              "ai": "Anguilla",
               "ag": "AG",
-              "bm": "Bermuda",
-              "ky": "Cayman Islands",
-              "gi": "Gibraltar",
-              "gu": "Guam",
-              "im": "Isle of Man",
               "lc": "Saint Lucia",
               "vc": "Saint Vincent and the Grenadines",
               "tt": "Trinidad and Tobago",
-              "vi": "U.S. Virgin Islands",
-              "aq": "Antarctica",
-              "aw": "Aruba",
               "ba": "Bosnia and Herzegovina",
               "cd": "CD",
               "cg": "CG",
               "ci": "CI",
-              "cw": "Curaçao",
-              "fo": "Faroe Islands",
-              "pf": "French Polynesia",
-              "gl": "Greenland",
-              "gp": "Guadeloupe",
-              "hk": "Hong Kong",
-              "xk": "Kosovo",
-              "mq": "Martinique",
-              "nc": "New Caledonia",
               "kp": "KP",
-              "re": "Réunion",
               "kr": "KR",
-              "bq": "Bonaire",
               "ru": "Russia",
               "ir": "Iran",
               "sy": "Syria",
@@ -70,7 +52,31 @@ jobs:
               "tr": "Turkey",
               "ps": "Palestine",
               "mm": "Myanmar",
-              "va": "Vatican City"
+              "va": "Vatican City",
+              "mo": "🇲🇴 Macao",
+              "pr": "🇵🇷 Puerto Rico",
+              "as": "🇦🇸 American Samoa",
+              "ai": "🇦🇮 Anguilla",
+              "bm": "🇧🇲 Bermuda",
+              "ky": "🇰🇾 Cayman Islands",
+              "gi": "🇬🇮 Gibraltar",
+              "gu": "🇬🇺 Guam",
+              "im": "🇮🇲 Isle of Man",
+              "vi": "🇻🇮 U.S. Virgin Islands",
+              "um": "🇺🇲 U.S. Outlying Islands",
+              "aq": "🇦🇶 Antarctica",
+              "aw": "🇦🇼 Aruba",
+              "bq": "🇧🇶 Bonaire",
+              "cw": "🇨🇼 Curaçao",
+              "fo": "🇫🇴 Faroe Islands",
+              "pf": "🇵🇫 French Polynesia",
+              "gl": "🇬🇱 Greenland",
+              "gp": "🇬🇵 Guadeloupe",
+              "hk": "🇭🇰 Hong Kong",
+              "xk": "🇽🇰 Kosovo",
+              "mq": "🇲🇶 Martinique",
+              "nc": "🇳🇨 New Caledonia",
+              "re": "🇷🇪 Réunion"
           }
 
           host = ".".join(["raw", "githubusercontent", "com"])
