@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios com bandeiras 100% funcionais
+      - name: Juntar listas de radios sem misturar territorios
         run: |
           python3 - << 'EOF'
           import urllib.request, re
@@ -24,7 +24,7 @@ jobs:
           ott_names = {
               "gb": "UK",
               "us": "USA",
-              "um": "USA",
+              "um": "USA - Outlying Islands",
               "cv": "Cabo Verde",
               "mo": "Macao",
               "pr": "Puerto Rico",
@@ -46,19 +46,19 @@ jobs:
               "cd": "CD",
               "cg": "CG",
               "ci": "CI",
-              "cw": "CW",
+              "cw": "Curaçao",
               "fo": "Faroe Islands",
               "pf": "French Polynesia",
               "gl": "Greenland",
               "gp": "Guadeloupe",
               "hk": "Hong Kong",
-              "xk": "Albania",
+              "xk": "Kosovo",
               "mq": "Martinique",
               "nc": "New Caledonia",
               "kp": "KP",
               "re": "Réunion",
               "kr": "KR",
-              "bq": "Netherlands",
+              "bq": "Bonaire",
               "ru": "Russia",
               "ir": "Iran",
               "sy": "Syria",
