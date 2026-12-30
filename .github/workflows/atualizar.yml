@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Juntar listas de radios com nomes exatos para OTT
+      - name: Juntar listas de radios com bandeiras 100% funcionais
         run: |
           python3 - << 'EOF'
           import urllib.request, re
@@ -30,7 +30,7 @@ jobs:
               "pr": "Puerto Rico",
               "as": "American Samoa",
               "ai": "Anguilla",
-              "ag": "AC",
+              "ag": "AG",
               "bm": "Bermuda",
               "ky": "Cayman Islands",
               "gi": "Gibraltar",
@@ -43,10 +43,10 @@ jobs:
               "aq": "Antarctica",
               "aw": "Aruba",
               "ba": "Bosnia and Herzegovina",
-              "cd": "CG",
-              "cg": "Congo - Brazzaville",
-              "ci": "IV",
-              "cw": "Curaçao",
+              "cd": "CD",
+              "cg": "CG",
+              "ci": "CI",
+              "cw": "CW",
               "fo": "Faroe Islands",
               "pf": "French Polynesia",
               "gl": "Greenland",
@@ -55,9 +55,9 @@ jobs:
               "xk": "Albania",
               "mq": "Martinique",
               "nc": "New Caledonia",
-              "kp": "KN",
+              "kp": "KP",
               "re": "Réunion",
-              "kr": "KS",
+              "kr": "KR",
               "bq": "Netherlands",
               "ru": "Russia",
               "ir": "Iran",
